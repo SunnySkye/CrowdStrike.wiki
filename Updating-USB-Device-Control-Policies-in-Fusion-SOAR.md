@@ -89,7 +89,9 @@ Fortunately, this does not prevent the exception from being created.
 
 Finally, you can share the API function with Fusion.
 To do this, simply use the Workflow Share Settings within the function settings as shown below:
+
 ![image](https://github.com/user-attachments/assets/8e7b7602-0f88-4938-90a8-f9ec180de76c)
+
 ![image](https://github.com/user-attachments/assets/09985bde-7aea-4245-bb17-2a358f53182e)
 
 Once this is shared, you must deploy your Foundry application.
