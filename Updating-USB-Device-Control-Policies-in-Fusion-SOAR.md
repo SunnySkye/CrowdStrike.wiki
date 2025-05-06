@@ -33,10 +33,13 @@ In this case, we're only interested in the endpoint that handles USB Device Cont
 
 ## Configuring the API in Foundry
 * Within a Foundry application, open the “integrations” section
+
 ![image](https://github.com/user-attachments/assets/7365c956-fcc6-4584-b0fe-9f1c5f83b7c3)
 
 *Add an API integration, and select “Start from an OpenAPI”
+
 ![image](https://github.com/user-attachments/assets/b9b43940-c53e-43df-b4bf-07252474c9a9)
+
 ![image](https://github.com/user-attachments/assets/621ffdac-8b9f-4709-b4fc-6385c47fdca3)
 
 *Upload the file you created with the Python script.
